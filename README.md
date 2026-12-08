@@ -25,6 +25,81 @@ Cybersecurity is constantly changing, so I treat learning as a continuous proces
 I regularly explore new technologies, security concepts, vulnerabilities, attack techniques, defensive mechanisms, automation approaches, and research methodologies through labs, experimentation, security challenges, open-source projects, and independent research.
 <br>
 <br>
+#
+<!-- ============ ELITE CERTIFICATIONS ============ -->
+
+<h2 align="center">✦ ELITE CERTIFICATIONS ✦</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/ELITE-CERTIFICATIONS-00D9FF?style=for-the-badge&labelColor=101827">
+  <img src="https://img.shields.io/badge/PROFESSIONAL-SECURITY-FF6B00?style=for-the-badge&labelColor=101827">
+</p>
+
+<table bgcolor="#000000" border="1" bordercolor="#00D9FF" width="100%">
+<tr bgcolor="#0B0F19">
+
+<!-- CEH CERTIFICATION -->
+<td align="center" width="50%" bgcolor="#0B0F19">
+
+<h3>🪪 CEH</h3>
+
+<img
+  src="./image_downloader_1796751427636.jpeg"
+  width="95%"
+  alt="Certified Ethical Hacker"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/CEH-CERTIFIED-00D9FF?style=for-the-badge&labelColor=101827">
+
+<br><br>
+
+<b>Certified Ethical Hacker</b>
+
+<br>
+
+<sub>EC-Council</sub>
+
+</td>
+
+<!-- OSCP+ CERTIFICATION -->
+<td align="center" width="50%" bgcolor="#0B0F19">
+
+<h3>🔴 OSCP+</h3>
+
+<img
+  src="./image_downloader_1794939893539_upscaled.png"
+  width="95%"
+  alt="Offensive Security OSCP+"
+/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/OSCP%2B-CERTIFIED-FF6B00?style=for-the-badge&labelColor=101827">
+
+<br><br>
+
+<b>Offensive Security Certified Professional</b>
+
+<br>
+
+<sub>OffSec</sub>
+
+</td>
+
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/✦_KNOWLEDGE-00D9FF?style=flat-square&labelColor=101827">
+  <img src="https://img.shields.io/badge/✦_RESEARCH-00D9FF?style=flat-square&labelColor=101827">
+  <img src="https://img.shields.io/badge/✦_SECURITY-FF6B00?style=flat-square&labelColor=101827">
+</p>
+
+<!-- =============================================== -->
+#
+
+
 # ![Connect with me](https://readme-typing-svg.demolab.com?font=Space+Grotesk&size=32&pause=1000&color=FF3131&center=true&width=400&lines=Connect+with+me)
 **Let's Connect together and build something crazy & futuristic 👀🛠️**
 <br>
