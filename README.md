@@ -57,8 +57,7 @@ I regularly explore new technologies, security concepts, vulnerabilities, attack
 <b>Certified Ethical Hacker</b>
 
 <br>
-
-<sub>EC-Council</sub>
+<sub><a href = "https://eccouncil.org">EC-COUNCIL</a></sub>
 
 </td>
 
@@ -82,8 +81,7 @@ I regularly explore new technologies, security concepts, vulnerabilities, attack
 <b>Offensive Security Certified Professional</b>
 
 <br>
-
-<sub>OffSec</sub>
+<sub><a href = "https://offsec.com">OffSec</a></sub>
 
 </td>
 
