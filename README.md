@@ -66,6 +66,46 @@ I regularly explore new technologies, security concepts, vulnerabilities, attack
   </a>
 </p>
 
+#
+
+<!-- SOCIAL ENGINEERING TEMPLATES -->
+<div class="project-card">
+
+  <h2>
+   📩🧠 Social-Engineering~Templates
+  </h2>
+
+  <p>
+    <a href="https://github.com/aribannawar/Social-Engineering-Templates">
+      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+    </a>
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/WEB_UI_DEVELOPMENT-008CBA?style=for-the-badge" alt="Web UI Development">
+    <img src="https://img.shields.io/badge/INTERACTIVE_UI-00A884?style=for-the-badge" alt="Interactive UI">
+  </p>
+
+  <p>
+    <img src="https://img.shields.io/badge/PHISHING_AWARENESS-C0392B?style=for-the-badge" alt="Phishing Awareness">
+    <img src="https://img.shields.io/badge/HUMAN_FACTORS-6C5CE7?style=for-the-badge" alt="Human Factors">
+    <img src="https://img.shields.io/badge/EMAIL_BRANDING-34495E?style=for-the-badge" alt="Email Branding">
+  </p>
+
+  <p>
+    <strong>'Social-Engineering~Templates'</strong> is an automated premium SPhising (Smart Phising) project created to demonstrate how real world attack works on human phycological mind 🪤🧠.
+  </p>
+
+  <a href="https://github.com/aribannawar/Social-Engineering-Templates">
+    View Project on GitHub →
+  </a>
+
+</div>
+
+#
+
 ### 🤖💥 Hunting-Webserver
 
 
