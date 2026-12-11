@@ -217,13 +217,6 @@ Hang Tight...***
 
 ---
 
-### 💗 Love-project 
-![Love Project](https://img.shields.io/badge/💌_Love--Project-Personal%20Web%20App-ff69b4?style=for-the-badge)
-
-***[love-project](https://github.com/aribannawar/Love-project.git) is a specialized web project that I've built for personally my beloved 💟🎀. This project is all about a little love surprise for her. She really loved it.☄️<br>
-😪 But later I thought that to make the project public as repository so that Anyone can get help from it and also gain the idea seeing out this love project to make these kinds of for their partner also 👀💝.📂The project contains some special features such as 'index.html' for the first the beginning interface intro design, 'puzzle.html' for some special questions, 'memory.html' for the past previous old days memories ✨ \ [These questions are written here for us during I coded them, you can change them according to you and her old memories], 'terminal.html' for the console UI designed booting terminal, 'book.html' for yours private photos or her photos🖼️.***
-
----
 
 ### 🖼️🐞 IMGvoid Executive RAT 
 
